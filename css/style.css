@@ -68,7 +68,6 @@ body {
 .button {
     background-color: var(--cor-destaque);
     color:white;
-    font-weight: 600;
 }
 
 .button:hover{
@@ -76,6 +75,7 @@ body {
     color:white;
 }
 
+/* texto dentro dos cards */
 .card-title-text {
   color: var(--cor-destaque);
 }
@@ -88,6 +88,7 @@ body {
   color: var(--cor-texto-secundario);
 }
 
+/* imagem mapa */ 
 .bg-image {
       width: 100%;
     /* max-width: 600px; */
@@ -105,4 +106,21 @@ body {
 
 .bg-image:hover{
 filter: brightness(1.0);
+}
+
+
+/* botão - saber mais */
+.btn-bg-color {
+  background-color: var(--cor-linha);
+  color: var(--cor-texto-secundario);
+}
+
+
+/* cards - linhas */
+.card-text {
+  color: var(--cor-texto);
+}
+
+.card-text-state {
+  color: rgb(49, 152, 36);
 }
