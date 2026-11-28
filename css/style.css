@@ -1,0 +1,77 @@
+/* barra de navegação */
+.navsticky {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #FFFFFF;
+}
+
+.text-nav {
+  color: #00305F;
+}
+
+.logo{
+  fill:var(--cor-superficie)
+}
+/* - design tokens - tema claro */
+
+:root {
+  color-scheme: light;
+
+  --cor-fundo: #d1eafe;
+  --cor-superficie: #FFFFFF;
+  --cor-texto: #00305F;
+  --cor-texto-secundario: #526B82;
+  --cor-destaque:#F5C400;
+  --cor-suave: #E5EEF5;
+  --cor-linha: #6d9ab8;
+
+  --raio: 20px;
+  --espaco: 24px;
+  --duracao: 250ms;
+
+  --sombra: 0 12px 36px rgb(0 48 95 / 8%);
+}
+
+/* design tokens - tema escuro */
+
+:root:has(#modo-escuro:checked) {
+  color-scheme: dark;
+
+  --cor-fundo: #003d79;
+  --cor-superficie: #001A33;
+  --cor-texto: #FFFFFF;
+  --cor-texto-secundario: #C3D7E8;
+  --cor-destaque: #F5C400;
+  --cor-suave: #16466F;
+  --cor-linha: #3B7399;
+
+  --sombra: 0 12px 36px rgb(0 0 0 / 25%);
+}
+
+/* estilos gerais */
+
+body {
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 2;
+  padding: 0;
+  margin: 0;
+}
+
+.h3{
+  color: var(--cor-destaque);
+}
+
+/* botões personalizados */
+.button {
+    background-color: var(--cor-destaque);
+    color:white;
+    font-weight: 600;
+}
+
+.button:hover{
+    background-color:var(--cor-linha);
+    color:white;
+}
