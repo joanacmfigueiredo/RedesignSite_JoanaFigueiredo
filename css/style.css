@@ -21,10 +21,10 @@
   --cor-fundo: #d1eafe;
   --cor-superficie: #FFFFFF;
   --cor-texto: #00305F;
-  --cor-texto-secundario: #526B82;
+  --cor-texto-secundario: #96b2cd;
   --cor-destaque:#F5C400;
   --cor-suave: #E5EEF5;
-  --cor-linha: #6d9ab8;
+  --cor-linha: #1a385b;
 
   --raio: 20px;
   --espaco: 24px;
@@ -74,4 +74,35 @@ body {
 .button:hover{
     background-color:var(--cor-linha);
     color:white;
+}
+
+.card-title-text {
+  color: var(--cor-destaque);
+}
+
+.card-bg-color{
+  background-color: var(--cor-linha);
+}
+
+.card-content-text{
+  color: var(--cor-texto-secundario);
+}
+
+.bg-image {
+      width: 100%;
+    /* max-width: 600px; */
+
+    /* width: min(600px,100%); */
+
+    height: 600px;
+    background-image: url(../images/mapa.jpeg);
+    background-position: center;
+    background-size:cover;
+    background-repeat: no-repeat;  
+    filter: brightness(0.6);
+    transition: transform 1s, filter 0.4s ease;
+}
+
+.bg-image:hover{
+filter: brightness(1.0);
 }
