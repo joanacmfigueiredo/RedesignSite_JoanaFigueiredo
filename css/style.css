@@ -183,11 +183,6 @@ body {
   background-color: #F96915;
 }
 
-
-.list-group-item {
-  border-color: var();
-}
-
 /* rodapé */
 .footer {
   background-color: var(--cor-texto-secundario);
