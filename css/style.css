@@ -3,7 +3,7 @@
   position: sticky;
   top: 0;
   z-index: 1000;
-  background-color: #FFFFFF;
+  background-color: var(--cor-cabecalho);
 }
 
 .text-nav {
@@ -26,6 +26,7 @@
   --cor-destaque: #F5C400;
   --cor-suave: #E5EEF5;
   --cor-linha: #1a385b;
+  --cor-cabecalho: #FFFFFF;
 
   --raio: 20px;
   --espaco: 24px;
@@ -46,6 +47,7 @@
   --cor-destaque: #F5C400;
   --cor-suave: #16466F;
   --cor-linha: #3B7399;
+  --cor-cabecalho: #C3D7E8;
 
   --sombra: 0 12px 36px rgb(0 0 0 / 25%);
 }
@@ -221,11 +223,10 @@ body {
   background-color: var(--cor-destaque);
   color: white;
   text-decoration: none;
-  transition: background-color 400ms;
 }
 
 /* texto */
-.button-viagem > span {
+.button-viagem span {
   position: absolute;
   left: 0;
   width: 72%;
@@ -252,7 +253,7 @@ body {
 }
 
 /* animação */
-.button-viagem:hover > span {
+.button-viagem:hover span {
   left: -72%;
 }
 
@@ -270,6 +271,23 @@ body {
   background-color: var(--cor-destaque);
 }
 
+/* borda */
 .btn {
   border: none;
+}
+
+#linhas {
+  scroll-margin-top: 50px;
+}
+
+#sobre {
+  scroll-margin-top: 50px;
+}
+
+#noticias {
+  scroll-margin-top: 50px;
+}
+
+#contactos {
+  scroll-margin-top: 50px;
 }
