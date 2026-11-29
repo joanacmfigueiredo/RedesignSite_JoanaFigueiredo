@@ -71,7 +71,7 @@ body {
 }
 
 .button:hover{
-    background-color:var(--cor-linha);
+    background-color:var(--cor-texto-secundario);
     color:white;
 }
 
@@ -118,7 +118,7 @@ filter: brightness(1.0);
 
 /* cards - linhas */
 .card-text {
-  color: var(--cor-texto);
+  color: #00305F;
 }
 
 .card-text-state {
@@ -167,4 +167,9 @@ filter: brightness(1.0);
 
 .line-f {
     background-color: #F96915;
+}
+
+
+.list-group-item {
+  border-color: var();
 }
