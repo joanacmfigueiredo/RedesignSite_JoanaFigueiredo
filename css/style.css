@@ -98,6 +98,10 @@ body {
   color: var(--cor-texto-secundario);
 }
 
+.card-content-text-small {
+  font-size: 12px;
+}
+
 /* imagem mapa */
 .bg-image {
   width: 100%;
@@ -290,4 +294,37 @@ body {
 
 #contactos {
   scroll-margin-top: 50px;
+}
+
+/* linhas - página */
+#linhaA {
+  scroll-margin-top: 90px;
+}
+
+#linhaB {
+  scroll-margin-top: 90px;
+}
+
+#linhaC {
+  scroll-margin-top: 90px;
+}
+
+#linhaD {
+  scroll-margin-top: 90px;
+}
+
+#linhaE {
+  scroll-margin-top: 90px;
+}
+
+#linhaF {
+  scroll-margin-top: 90px;
+}
+
+/* card noticias - conteúdo*/
+.card-noticias-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
 }
