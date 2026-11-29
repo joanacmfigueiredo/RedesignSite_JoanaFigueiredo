@@ -10,9 +10,10 @@
   color: #00305F;
 }
 
-.logo{
-  fill:var(--cor-superficie)
+.logo {
+  fill: var(--cor-superficie)
 }
+
 /* - design tokens - tema claro */
 
 :root {
@@ -22,7 +23,7 @@
   --cor-superficie: #FFFFFF;
   --cor-texto: #00305F;
   --cor-texto-secundario: #96b2cd;
-  --cor-destaque:#F5C400;
+  --cor-destaque: #F5C400;
   --cor-suave: #E5EEF5;
   --cor-linha: #1a385b;
 
@@ -58,54 +59,61 @@ body {
   line-height: 2;
   padding: 0;
   margin: 0;
+
+  transition:
+    background-color var(--duracao),
+    color var(--duracao);
 }
 
-.h3{
+.h3 {
   color: var(--cor-destaque);
 }
 
 /* botões personalizados */
 .button {
-    background-color: var(--cor-destaque);
-    color:white;
+  background-color: var(--cor-destaque);
+  color: white;
+  transition-property: background-color;
+  transition-duration: 400ms;
 }
 
-.button:hover{
-    background-color:var(--cor-texto-secundario);
-    color:white;
+.button:hover {
+  background-color: var(--cor-texto-secundario);
+  color: white;
 }
+
 
 /* texto dentro dos cards */
 .card-title-text {
   color: var(--cor-destaque);
 }
 
-.card-bg-color{
+.card-bg-color {
   background-color: var(--cor-linha);
 }
 
-.card-content-text{
+.card-content-text {
   color: var(--cor-texto-secundario);
 }
 
-/* imagem mapa */ 
+/* imagem mapa */
 .bg-image {
-      width: 100%;
-    /* max-width: 600px; */
+  width: 100%;
+  /* max-width: 600px; */
 
-    /* width: min(600px,100%); */
+  /* width: min(600px,100%); */
 
-    height: 600px;
-    background-image: url(../images/mapa.jpeg);
-    background-position: center;
-    background-size:cover;
-    background-repeat: no-repeat;  
-    filter: brightness(0.6);
-    transition: transform 1s, filter 0.4s ease;
+  height: 600px;
+  background-image: url(../images/mapa.jpeg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  filter: brightness(0.6);
+  transition: filter 0.4s ease;
 }
 
-.bg-image:hover{
-filter: brightness(1.0);
+.bg-image:hover {
+  filter: brightness(1.0);
 }
 
 
@@ -128,45 +136,45 @@ filter: brightness(1.0);
 
 /* círculo das linhas */
 .line-circle {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 
-    width: 32px;
-    height: 32px;
+  width: 32px;
+  height: 32px;
 
-    border-radius: 50%;
-    color: white;
-    font-size: 16px;
-    font-weight: bold;
+  border-radius: 50%;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
 
-    margin-left: 5px;
-    line-height: 1;
+  margin-left: 5px;
+  line-height: 1;
 }
 
 /* cores dos círculos das linhas */
 .line-a {
-    background-color: #0083D7;
+  background-color: #0083D7;
 }
 
 .line-b {
-    background-color: #E62621;
+  background-color: #E62621;
 }
 
 .line-c {
-    background-color: #6EAB24;
+  background-color: #6EAB24;
 }
 
 .line-d {
-    background-color: #FFA700;
+  background-color: #FFA700;
 }
 
 .line-e {
-    background-color: #645A95;
+  background-color: #645A95;
 }
 
 .line-f {
-    background-color: #F96915;
+  background-color: #F96915;
 }
 
 
@@ -181,10 +189,87 @@ filter: brightness(1.0);
 }
 
 #inicio {
-   scroll-margin-top: 100px;
+  scroll-margin-top: 100px;
 }
 
 .footer-link {
-text-decoration: none;
-color: var(--cor-fundo);
+  text-decoration: none;
+  color: var(--cor-fundo);
+}
+
+/* animações card-border */
+.card-border {
+  border-color: #0000002d;
+  transition: border-color 0.5s linear;
+;
+}
+
+.card-border:hover {
+  border-color: var(--cor-destaque);
+}
+
+
+/* botão Planear Viagem */
+.button-viagem {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  width: 280px;
+  height: 65px;
+  line-height: 65px;
+  padding: 0;
+  background-color: var(--cor-destaque);
+  color: white;
+  text-decoration: none;
+  transition: background-color 400ms;
+}
+
+/* texto */
+.button-viagem > span {
+  position: absolute;
+  left: 0;
+  width: 72%;
+  height: 100%;
+  text-align: center;
+  transition: left 500ms ease-out 450ms;
+}
+
+/* área da seta */
+.button-viagem .icon {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 28%;
+  height: 100%;
+  background-color: var(--cor-texto-secundario);
+  transition: width 750ms ease-in 200ms;
+}
+
+/* seta */
+.button-viagem .icon span {
+  font-size: 24px;
+  transition: font-size 950ms linear;
+}
+
+/* animação */
+.button-viagem:hover > span {
+  left: -72%;
+}
+
+.button-viagem:hover .icon {
+  width: 100%;
+}
+
+.button-viagem:hover .icon span {
+  font-size: 38px;
+}
+
+/* hover */
+.button-viagem:hover {
+  color: white;
+  background-color: var(--cor-destaque);
+}
+
+.btn {
+  border: none;
 }
