@@ -14,7 +14,7 @@ O projeto foi desenvolvido no âmbito da unidade curricular de HTML e CSS, aplic
 
 # Ligação para o website publicado no GitHub Pages
 
-GitHub Pages:
+GitHub Pages: https://joanacmfigueiredo.github.io/RedesignSite_JoanaFigueiredo/
 
 Repositório GitHub: https://github.com/joanacmfigueiredo/RedesignSite_JoanaFigueiredo
 
