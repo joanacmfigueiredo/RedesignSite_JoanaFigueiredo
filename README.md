@@ -16,7 +16,7 @@ O projeto foi desenvolvido no âmbito da unidade curricular de HTML e CSS, aplic
 
 GitHub Pages:
 
-Repositório GitHub:
+Repositório GitHub: https://github.com/joanacmfigueiredo/RedesignSite_JoanaFigueiredo
 
 # Descrição do conceito visual
 
